@@ -1,0 +1,307 @@
+{
+ "id": "w015",
+ "repo": "shujishogyojo",
+ "repository": "https://github.com/boku-kai/shujishogyojo",
+ "title": "集字聖教序",
+ "writer": "王羲之 (懐仁の集字)",
+ "script": "行書",
+ "era": "唐",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/902608",
+   "title": "[大唐三蔵聖教序]",
+   "year": 1893,
+   "source": "https://dl.ndl.go.jp/pid/902608",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/902608/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/902608/images/001.jpg",
+     "thumb": "ndl/902608/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000001",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      195,
+      38,
+      3449,
+      3446
+     ]
+    },
+    {
+     "file": "ndl/902608/images/002.jpg",
+     "thumb": "ndl/902608/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000002",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      199,
+      45,
+      3438,
+      3439
+     ]
+    },
+    {
+     "file": "ndl/902608/images/003.jpg",
+     "thumb": "ndl/902608/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000003",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      195,
+      56,
+      3434,
+      3428
+     ]
+    },
+    {
+     "file": "ndl/902608/images/004.jpg",
+     "thumb": "ndl/902608/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000004",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      120,
+      68,
+      3453,
+      3416
+     ]
+    },
+    {
+     "file": "ndl/902608/images/005.jpg",
+     "thumb": "ndl/902608/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000005",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      120,
+      75,
+      3449,
+      3409
+     ]
+    },
+    {
+     "file": "ndl/902608/images/006.jpg",
+     "thumb": "ndl/902608/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000006",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      135,
+      79,
+      3434,
+      3405
+     ]
+    },
+    {
+     "file": "ndl/902608/images/007.jpg",
+     "thumb": "ndl/902608/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000007",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      128,
+      83,
+      3445,
+      3401
+     ]
+    },
+    {
+     "file": "ndl/902608/images/008.jpg",
+     "thumb": "ndl/902608/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000008",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      128,
+      86,
+      3442,
+      3398
+     ]
+    },
+    {
+     "file": "ndl/902608/images/009.jpg",
+     "thumb": "ndl/902608/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000009",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      139,
+      83,
+      3426,
+      3401
+     ]
+    },
+    {
+     "file": "ndl/902608/images/010.jpg",
+     "thumb": "ndl/902608/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000010",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      105,
+      79,
+      3453,
+      3405
+     ]
+    },
+    {
+     "file": "ndl/902608/images/011.jpg",
+     "thumb": "ndl/902608/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000011",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      113,
+      75,
+      3445,
+      3409
+     ]
+    },
+    {
+     "file": "ndl/902608/images/012.jpg",
+     "thumb": "ndl/902608/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000012",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      128,
+      79,
+      3438,
+      3405
+     ]
+    },
+    {
+     "file": "ndl/902608/images/013.jpg",
+     "thumb": "ndl/902608/thumbs/013.jpg",
+     "frame": 13,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000013",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      105,
+      79,
+      3457,
+      3405
+     ]
+    },
+    {
+     "file": "ndl/902608/images/014.jpg",
+     "thumb": "ndl/902608/thumbs/014.jpg",
+     "frame": 14,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000014",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      113,
+      86,
+      3445,
+      3398
+     ]
+    },
+    {
+     "file": "ndl/902608/images/015.jpg",
+     "thumb": "ndl/902608/thumbs/015.jpg",
+     "frame": 15,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000015",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      128,
+      86,
+      3438,
+      3398
+     ]
+    },
+    {
+     "file": "ndl/902608/images/016.jpg",
+     "thumb": "ndl/902608/thumbs/016.jpg",
+     "frame": 16,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000016",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      98,
+      90,
+      3468,
+      3394
+     ]
+    },
+    {
+     "file": "ndl/902608/images/017.jpg",
+     "thumb": "ndl/902608/thumbs/017.jpg",
+     "frame": 17,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000017",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      120,
+      94,
+      3449,
+      3390
+     ]
+    },
+    {
+     "file": "ndl/902608/images/018.jpg",
+     "thumb": "ndl/902608/thumbs/018.jpg",
+     "frame": 18,
+     "original": "https://dl.ndl.go.jp/api/iiif/902608/R0000018",
+     "width": 3753,
+     "height": 3484,
+     "rect": [
+      124,
+      101,
+      3442,
+      3383
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 2617,
+  "books": [
+   {
+    "book": "王羲之集帖 集字聖教序 (1893 年の複製)",
+    "year": "1893",
+    "source": "https://dl.ndl.go.jp/pid/902414",
+    "holder": "国立国会図書館",
+    "count": 1299,
+    "scripts": {
+     "行書": 1299
+    }
+   },
+   {
+    "book": "集字聖教序 (1893 年の複製)",
+    "year": "1893",
+    "source": "https://dl.ndl.go.jp/pid/902608",
+    "holder": "国立国会図書館",
+    "count": 1318,
+    "scripts": {
+     "行書": 1318
+    }
+   }
+  ]
+ }
+}
