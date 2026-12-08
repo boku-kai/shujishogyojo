@@ -1,0 +1,29 @@
+{
+ "id": "w015",
+ "title": "集字聖教序",
+ "yomi": "しゅうじしょうぎょうじょ",
+ "aliases": [
+  "集王聖教序",
+  "懐仁集字聖教序",
+  "大唐三蔵聖教序"
+ ],
+ "writer": "王羲之 (懐仁の集字)",
+ "writerYomi": "おうぎし (かいじんのしゅうじ)",
+ "script": "行書",
+ "era": "唐",
+ "country": "中国",
+ "witnesses": [
+  {
+   "name": "宋拓聖教序",
+   "kind": "",
+   "holder": "",
+   "source": "npm-commons",
+   "url": "https://commons.wikimedia.org/wiki/Category:宋拓聖教序",
+   "images": "3 冊・146 画像",
+   "rights": "",
+   "credit": "",
+   "note": "",
+   "checked": true
+  }
+ ]
+}
